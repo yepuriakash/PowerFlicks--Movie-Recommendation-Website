@@ -6,7 +6,7 @@ PowerFlicks is a full-stack movie discovery web application designed to make fin
 
 It combines live movie data from TMDB with search, discovery, movie details, recommendations, watchlists, community reviews, ratings, and movie-personality features in a single interface.
 
-Copyright & Usage
+## Copyright & Usage
 
 © 2026 Akash Chandra Yepuri. All Rights Reserved.
 
